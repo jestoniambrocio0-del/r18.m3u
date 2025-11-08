@@ -1,0 +1,6 @@
+#EXTINF:-1 tvg-logo="https://tse2.mm.bing.net/th/id/OIP.VkQtIMIzT0AOo-os80DbSwHaHa?pid=Api&P=0&h=180",AYAW KOL1
+https://s3.prns3video.xyz/hls/0001000/1707/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://tse2.mm.bing.net/th/id/OIP.VkQtIMIzT0AOo-os80DbSwHaHa?pid=Api&P=0&h=180",AYAW KOL2
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+https://s3.prns3video.xyz/hls/0001000/1706/master.m3u8
